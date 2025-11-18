@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sorveteria do Sabor</title>
+
+     <link rel="icon" type="img/png" href="img/sorvete.icon.png">
+    <style>
+        h1 {
+            color: brown;
+            margin-bottom: 10px;
+            border-bottom: 2px solid brown;
+            padding-bottom: 5px;
+            text-align: center;
+        }
+
+        h3 {
+            color: brown;
+            margin-bottom: 10px;
+            border-bottom: 2px solid brown;
+            padding-bottom: 5px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url(img/sorvete1.png.jpeg);
+            background-size: cover;
+            background-position: center;     
+            background-repeat: no-repeat;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        nav {
+            background-color: #e67e22;
+            width: 100%;
+            padding: 15px 0;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #fef3e2;
+        }
+
+        nav ul li a.active {
+            text-decoration: underline;
+        }
+
+        main {
+            margin-top: 120px;
+            width: 80%;
+            max-width: 900px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .caixa {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.15);
+            width: 100%;
+            text-align: center;
+        }
+
+        .caixa h2 {
+            color: #e67e22;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #e67e22;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .caixa p {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .sabores {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .sabores li {
+            background-color: #ffe6cc;
+            color: #d35400;
+            padding: 8px 15px;
+            border-radius: 8px;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .caixa img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    
+    <img src="img/sorvete.icon.png" width="200" style="margin-top: 90px;">
+    <h1>SORVETERIA ANA E HELEN</h1>
+
+    <nav>
+        <ul>
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="menu.html">Cadastros</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="cardapio.html">Cardápio</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="caixa">
+            <h2> Bem-vindo à Sorveteria do Sabor!</h2>
+            <p>Seja muito bem-vindo à nossa sorveteria! Aqui o calor se transforma em alegria e cada colherada é uma explosão de sabor. Trabalhamos com ingredientes frescos e receitas artesanais para garantir o melhor sorvete da cidade! Conheça mais sobre nossa loja e tenha uma experiência surreal. Garantia de satisfação 100%.</p>
+            <img src="img/sorvete2.jpeg">
+        </section>
+
+        <section class="caixa">
+            <h2>SORVETERIA DE ANA E HELEN</h2>
+            <h3>SOBRE NÓS</h3>
+            <img src="img/anahelen1.jpeg">
+            <p>Nos chamamos Ana Lívia Moreira e Helen Clara Farias Lima, ambas temos 15 anos de idade, e decidimos projetar uma sorveteria, juntando um grande amor por culinária com nossa experiência em desenvolvimento web!</p>
+        </section>
+
+        <section class="caixa">
+            <h2>Nossa História</h2>
+            <p>Desde 2025, a <strong>Sorveteria do Sabor</strong> conquista corações com sorvetes cremosos e irresistíveis. Começamos com uma pequena loja de bairro e hoje somos referência em qualidade, carinho e bom atendimento.</p>
+            <img src="img/sorveteria1.jpg">
+        </section>
+
+        <section class="caixa">
+            <h2>Nossos Sabores</h2>
+            <p>Temos opções para todos os gostos!</p>
+            <ul class="sabores">
+                <li>Chocolate Belga</li>
+                <li>Morango com Pedaços</li>
+                <li>Baunilha Cremosa</li>
+                <li>Limão Siciliano</li>
+                <li>Maracujá</li>
+                <li>Napolitano</li>
+                <li>Açaí</li>
+            </ul>
+        </section>
+
+        <section class="caixa">
+            <h2>Nossa Localização</h2>
+            <p>Estamos te esperando na <strong>Rua Paschoal Marmo, nº 1888 – Centro, Limeira-SP</strong>.</p>
+            <p>Venha nos visitar e se refrescar com os melhores sabores da região!</p>
+
+            <!-- MAPA MANTIDO -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.4528816018405!2d-47.4236403!3d-22.562159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8806c2c324933%3A0xe2108428886c8646!2sCol%C3%A9gio%20T%C3%A9cnico%20de%20Limeira%20-%20Unicamp!5e0!3m2!1spt-BR!2sbr!4v1762902494662!5m2!1spt-BR!2sbr"
+                width="600" height="450" style="border:0;" loading="lazy"></iframe>
+        </section>
+
+    </main>
+
+</body>
+</html>

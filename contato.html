@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Sorveteria do Sabor</title>
+    <link rel="icon" type="img/png" href="img/sorvete.icon.png">
+
+    <style>
+       
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+       
+        nav {
+            background-color: #e67e22;
+            width: 100%;
+            padding: 15px 0;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #fef3e2;
+        }
+
+        nav ul li a.active {
+            text-decoration: underline;
+        }
+
+       
+        main {
+            margin-top: 120px;
+            width: 80%;
+            max-width: 900px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            color: #e67e22;
+            text-align: center;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #e67e22;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .caixa {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.15);
+            width: 100%;
+        }
+
+      
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        th, td {
+            border: 1px solid #e0e0e0;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #ffe6cc;
+            color: #d35400;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        td {
+            color: #333;
+        }
+
+       
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #e67e22;
+        }
+
+        input, textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+            width: 100%;
+        }
+
+        button {
+            background-color: #e67e22;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+<body>
+
+   
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Cadastro</a></li>
+            <li><a href="contato.html" class="active">Contato</a></li>
+            <li><a href="cardapio.html">Cardápio</a></li>
+        </ul>
+    </nav>
+
+   
+    <main>
+
+        <section class="caixa">
+            <h2 style="color:#e67e22; text-align:center;">Informações de Contato</h2>
+            <table>
+                <tr>
+                    <th>Telefone</th>
+                    <td>(55) 99999-1234</td>
+                </tr>
+                <tr>
+                    <th>E-mail</th>
+                    <td>anahelen@sorveteriadosabor.com</td>
+                </tr>
+                <tr>
+                    <th>Endereço</th>
+                    <td>Rua Paschoal Marmo, nº 1888 – Centro, limeira-SP</td>
+                </tr>
+                <tr>
+                    <th>Horário de Funcionamento</th>
+                    <td>Seg a sex - 10h às 22h</td>
+                </tr>
+            </table>
+
+            <h2 style="color:#e67e22; text-align:center;">Envie uma Mensagem</h2>
+            <form action="#" method="post">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>

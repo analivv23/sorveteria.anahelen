@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido de Sorvete</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="img/png" href="img/sorvete.icon.png">
+    <style type="text/css">
+        body{
+            background-image: url('img/sorvete2.jpeg');
+            background-size: cover;         
+            background-position: center;     
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body >
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Cadastro</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="cardapio.html">Cardápio</a></li>
+        </ul>
+    </nav>
+
+   
+    <form action="/enviar-pedido" method="POST">
+        <h2>Pedido de Sorvete </h2>
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="numero">Número (telefone):</label>
+        <input type="tel" id="numero" name="numero" required>
+
+        <label for="rua">Rua:</label>
+        <input type="text" id="rua" name="rua" required>
+
+        <label for="bairro">Bairro:</label>
+        <input type="text" id="bairro" name="bairro" required>
+
+        <label for="numeroCasa">Número da Casa:</label>
+        <input type="number" id="numeroCasa" name="numeroCasa" required>
+
+        <div class="checkbox">
+            <input type="checkbox" id="usuario" name="usuario">
+            <label for="usuario">Já sou usuário</label>
+        </div>
+
+        <button type="submit">Fazer Pedido</button>
+    </form>
+
+</body>
+</html>

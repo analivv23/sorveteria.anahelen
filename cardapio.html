@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Sorveteria do Sabor</title>
+    <link rel="icon" type="img/png" href="img/sorvete.icon.png">
+
+    <style> 
+
+         button {
+            background-color: #e67e22;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #d35400;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url(img/sorvete2.jpeg);
+            background-size: cover;         
+            background-position: center;     
+            background-repeat: no-repeat;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+       
+        nav {
+            background-color: #e67e22;
+            width: 100%;
+            padding: 15px 0;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #fef3e2;
+        }
+
+        nav ul li a.active {
+            text-decoration: underline;
+        }
+
+       
+        main {
+            margin-top: 120px;
+            width: 90%;
+            max-width: 1000px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            color: #e67e22;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #e67e22;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+       
+        .produtos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .produto {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.15);
+            width: 280px;
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .produto:hover {
+            transform: scale(1.03);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+        }
+
+        .produto img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .produto h3 {
+            color: #e67e22;
+            margin-bottom: 8px;
+        }
+
+        .produto p {
+            color: #333;
+            font-size: 14px;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+
+        .preco {
+            font-size: 16px;
+            font-weight: bold;
+            color: #d35400;
+        }
+
+
+        
+        @media (max-width: 600px) {
+            nav ul li {
+                margin: 0 8px;
+            }
+
+            .produto {
+                width: 85%;
+            }
+
+            body {
+                background-size: cover;
+                background-attachment: fixed;
+            }
+        }
+
+
+        
+        @media print {
+
+            nav, button {
+                display: none !important; 
+            }
+
+            body {
+                background: white !important;
+            }
+
+            .produto {
+                border: 1px solid #000;
+                box-shadow: none;
+            }
+
+            .produtos {
+                gap: 5px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+   
+     <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Cadastros</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="">Cardápio</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="produtos">
+            <div class="produto">
+                <img src='img/chocolatebelga.jpg' alt="Sorvete de Chocolate">
+                <h3>Chocolate Belga</h3>
+                <p>Sorvete cremoso feito com cacau puro e chocolate belga artesanal.</p>
+                <span class="preco">R$ 9,90</span>
+                <button type="submit">FAZER PEDIDO</button>
+            </div>
+
+            <div class="produto">
+                <img src='img/sorvetemorango.jpg' alt="Sorvete de Morango">
+                <h3>Morango com Pedaços</h3>
+                <p>Feito com morangos frescos e pedaços suculentos da fruta.</p>
+                <span class="preco">R$ 8,90</span>
+                <button type="submit">FAZER PEDIDO</button>
+            </div>
+
+            <div class="produto">
+                <img src='img/sorvetebaunilha.jpg' alt="Sorvete de Baunilha">
+                <h3>Baunilha Cremosa</h3>
+                <p>O clássico sabor de baunilha com textura aveludada e leve toque de mel.</p>
+                <span class="preco">R$ 8,50</span>
+                <button type="submit">FAZER PEDIDO</button>
+            </div>
+
+            <div class="produto">
+                <img src='img/maracuja.jpg' alt="Sorvete de Maracujá">
+                <h3>Maracujá Tropical</h3>
+                <p>Refrescante e azedinho na medida certa, com sementes crocantes.</p>
+                <span class="preco">R$ 9,50</span>
+                <button type="submit">FAZER PEDIDO</button>
+            </div>
+
+            <div class="produto">
+                <img src='img/limao.jpg' alt="Sorvete de Limão">
+                <h3>Limão Siciliano</h3>
+                <p>Sabor cítrico e leve, ideal para dias quentes. Um clássico refrescante.</p>
+                <span class="preco">R$ 8,00</span>
+                <button type="submit">FAZER PEDIDO</button>
+            </div>
+
+            <div class="produto">
+                <img src='img/acaift.jpg' alt="Açaí ">
+                <h3>Açaí Tradicional</h3>
+                <p>Feito com polpa pura de açaí e cobertura opcional de banana e granola.</p>
+                <span class="preco">R$ 10,90</span>
+                <button type="submit">FAZER PEDIDO</button>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
